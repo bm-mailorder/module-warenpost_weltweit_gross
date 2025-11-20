@@ -1,16 +1,16 @@
 <?php
-namespace Blackmosquito\Umschlag2\Model\Carrier;
+namespace Blackmosquito\Warenpost_weltweit_gross\Model\Carrier;
 
 use Magento\Quote\Model\Quote\Address\RateRequest;
 use Magento\Shipping\Model\Rate\Result;
 
-class Umschlag2 extends \Magento\Shipping\Model\Carrier\AbstractCarrier implements
+class Warenpost_weltweit_gross extends \Magento\Shipping\Model\Carrier\AbstractCarrier implements
     \Magento\Shipping\Model\Carrier\CarrierInterface
 {
     /**
      * @var string
      */
-    protected $_code = 'umschlag2';
+    protected $_code = 'warenpost_weltweit_gross';
 
     /**
      * @param \Magento\Framework\App\Config\ScopeConfigInterface $scopeConfig
@@ -38,7 +38,7 @@ class Umschlag2 extends \Magento\Shipping\Model\Carrier\AbstractCarrier implemen
      */
     public function getAllowedMethods()
     {
-        return ['umschlag2' => $this->getConfigData('name')];
+        return ['warenpost_weltweit_gross' => $this->getConfigData('name')];
     }
 
     /**
@@ -57,10 +57,10 @@ class Umschlag2 extends \Magento\Shipping\Model\Carrier\AbstractCarrier implemen
         /** @var \Magento\Quote\Model\Quote\Address\RateResult\Method $method */
         $method = $this->_rateMethodFactory->create();
 
-        $method->setCarrier('umschlag2');
+        $method->setCarrier('warenpost_weltweit_gross');
         $method->setCarrierTitle($this->getConfigData('title'));
 
-        $method->setMethod('umschlag2');
+        $method->setMethod('warenpost_weltweit_gross');
         $method->setMethodTitle($this->getConfigData('name'));
 
         /*you can fetch shipping price from different sources over some APIs, we used price from config.xml - xml node price*/
