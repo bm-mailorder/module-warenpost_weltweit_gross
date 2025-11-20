@@ -2,16 +2,16 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
     <default>
         <carriers>
-            <umschlag2>
+            <warenpost_weltweit_gross>
                 <active>1</active>
                 <sallowspecific>0</sallowspecific>
-                <model>Blackmosquito\Umschlag2\Model\Carrier\Umschlag2</model>
-                <name>BM Umschlag gross</name>
+                <model>Blackmosquito\Warenpost_weltweit_gross\Model\Carrier\Warenpost_weltweit_gross</model>
+                <name>BM Warenpost Weltweit gross</name>
                 <price>7.50</price>
-                <title>BM-Umschlag gross</title>
+                <title>BM-Warenpost Weltweit gross</title>
                 <type>I</type>
                 <specificerrmsg>---</specificerrmsg>
-            </umschlag2>
+            </warenpost_weltweit_gross>
         </carriers>
     </default>
 </config>
